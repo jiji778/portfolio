@@ -1,0 +1,53 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html, body { height: 100%; }
+
+body {
+    font-family: Arial, sans-serif;
+    background: #fdf6ec;
+    color: #3a2e22;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+header { background: #8b5a2b; color: #fff; padding: 15px 30px; }
+header h1 { margin-bottom: 10px; }
+nav a, nav span { color: #fff; text-decoration: none; margin-right: 15px; }
+nav a:hover { text-decoration: underline; }
+
+main { flex: 1; max-width: 1000px; margin: 30px auto; padding: 0 20px; width: 100%; }
+
+h2 { margin-bottom: 15px; color: #8b5a2b; }
+
+/* Catalogue */
+.categorie { margin-bottom: 40px; }
+.produits { display: flex; flex-wrap: wrap; gap: 20px; }
+.carte {
+    background: #fff; border: 1px solid #e0d5c5; border-radius: 8px;
+    width: 220px; padding: 15px; text-align: center;
+}
+.carte img { width: 100%; height: 140px; object-fit: cover; border-radius: 6px; background:#eee; }
+.carte h3 { margin: 10px 0 5px; }
+.carte .prix { font-weight: bold; color: #8b5a2b; margin: 8px 0; }
+
+/* Formulaires */
+form { background: #fff; padding: 20px; border-radius: 8px; max-width: 400px; }
+label { display: block; margin-top: 10px; }
+input, select { width: 100%; padding: 8px; margin-top: 4px; }
+.bouton, button {
+    margin-top: 15px; padding: 10px 20px; background: #8b5a2b;
+    color: #fff; border: none; border-radius: 5px; cursor: pointer;
+}
+.bouton:hover, button:hover { background: #6f4621; }
+
+/* Tableaux */
+table { width: 100%; border-collapse: collapse; background: #fff; margin-top: 15px; }
+th, td { border: 1px solid #e0d5c5; padding: 10px; text-align: left; }
+th { background: #8b5a2b; color: #fff; }
+
+.message { padding: 10px; margin: 10px 0; border-radius: 5px; }
+.succes { background: #d4edda; color: #155724; }
+.erreur { background: #f8d7da; color: #721c24; }
+
+footer { background: #3a2e22; color: #fff; text-align: center; padding: 15px; }
