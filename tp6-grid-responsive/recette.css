@@ -1,0 +1,176 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; /* [cite: 27, 28, 29] */
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #333; /* [cite: 31] */
+}
+
+img {
+    max-width: 100%;
+    height: auto; /* [cite: 34, 35] */
+}
+.site-header {
+    background-color: #c0392b;
+    color: white;
+    padding: 20px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); /* [cite: 39] */
+}
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto; /* [cite: 40, 41] */
+}
+
+.site-header h1 {
+    font-size: 28px; /* [cite: 42, 44] */
+}
+
+.main-nav {
+    display: flex;
+    gap: 25px;
+    list-style: none; /* [cite: 42, 45] */
+}
+
+.main-nav a {
+    color: white;
+    text-decoration: none;
+    padding: 8px 12px;
+    transition: 0.3s background-color; /* [cite: 46, 47] */
+}
+
+.main-nav a:hover {
+    background-color: rgba(0, 0, 0, 0.2); /* [cite: 48] */
+}
+/* Layout [cite: 52, 71] */
+.page-layout {
+    display: grid;
+    grid-template-columns: 1fr;
+    min-height: calc(100vh - 150px);
+}
+
+.main-content {
+    padding: 20px;
+}
+
+/* Sidebar [cite: 54, 56, 57] */
+.sidebar {
+    background-color: #f8f9fa;
+    padding: 20px;
+    border-bottom: 1px solid #ddd;
+}
+
+.sidebar h3 {
+    font-size: 18px;
+    color: #2c3e50;
+    margin-bottom: 15px; /* [cite: 58, 59, 60] */
+}
+
+/* Recherche [cite: 61, 62, 64] */
+.search-box { margin-bottom: 30px; }
+.search-box input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    margin-bottom: 10px;
+}
+.search-box button {
+    width: 100%;
+    padding: 10px;
+    background-color: #c0392b;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+.search-box button:hover { background-color: #a93226; } /* [cite: 66] */
+.categories ul { list-style: none; }
+.categories li {
+    padding: 8px 0;
+    border-bottom: 1px solid #e0e0e0;
+    cursor: pointer;
+}
+.categories li:hover { color: #c0392b; }
+.hero-banner {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: white;
+    padding: 60px 20px;
+    text-align: center;
+    border-radius: 8px;
+    margin-bottom: 30px;
+}
+.hero-banner h2 { font-size: 32px; margin-bottom: 10px; } 
+.hero-banner p { font-size: 18px; opacity: 0.9; } 
+.recipes-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+}
+.recipe-card {
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    overflow: hidden;
+    transition: 0.3s box-shadow;
+}
+.recipe-card:hover { box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15); }
+
+.recipe-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover; 
+}
+
+.recipe-info {
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px; 
+}
+
+.recipe-info h3 { font-size: 20px; color: #2c3e50; } 
+.recipe-info .time, .recipe-info .difficulty { 
+    font-size: 14px; 
+    color: #7f8c8d; 
+}
+.site-footer {
+    background-color: #2c3e50;
+    color: white;
+    padding: 20px;
+    text-align: center; /* [cite: 93, 94] */
+}
+/* Tablette [cite: 97] */
+@media (min-width: 768px) {
+    .recipes-grid {
+        grid-template-columns: repeat(2, 1fr); /* [cite: 98, 99] */
+    }
+}
+
+/* Desktop [cite: 104] */
+@media (min-width: 1024px) {
+    .page-layout {
+        grid-template-columns: 280px 1fr; 
+        max-width: 1400px;
+        margin: 0 auto; /* [cite: 109, 110] */
+    }
+    
+    .sidebar { border-right: 1px solid #ddd; border-bottom: none; } 
+    
+    .main-content { padding: 30px; }    
+    .hero-banner { padding: 80px 40px; } 
+    .hero-banner h2 { font-size: 42px; } 
+    .hero-banner p { font-size: 22px; }   
+    .recipes-grid {
+        grid-template-columns: repeat(3, 1fr); 
+        gap: 25px;
+    }
+    
+    .main-nav { gap: 30px; } 
+}
