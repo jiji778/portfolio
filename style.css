@@ -294,3 +294,21 @@ footer {
   font-size: 0.85rem;
   font-weight: bold;
 }
+
+.projet {
+  padding: 0;
+  overflow: hidden;
+}
+
+.projet-texte {
+  padding: 24px;
+}
+
+.projet img {
+  display: block;
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  object-position: top;
+  background: var(--tag);
+}
