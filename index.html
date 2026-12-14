@@ -3,17 +3,18 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Portfolio de Jass – BTS SIO</title>
+  <title>Affane Jassim – Portfolio BTS SIO</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
   <header class="menu">
-    <a class="logo" href="#accueil">Jass.</a>
+    <a class="logo" href="#accueil">AJ.</a>
     <nav>
       <a href="#accueil">Accueil</a>
       <a href="#apropos">À propos</a>
       <a href="#competences">Compétences</a>
+      <a href="#experiences">Expériences</a>
       <a href="#projets">Projets</a>
       <a href="#contact">Contact</a>
     </nav>
@@ -23,10 +24,11 @@
   <main>
 
     <section id="accueil" class="accueil">
-      <p class="petit-titre">Étudiant en BTS SIO</p>
-      <h1>Jass<br>Développeur web</h1>
+      <p class="petit-titre">Étudiant en informatique · BTS SIO</p>
+      <h1>Affane Jassim<br>Développeur web</h1>
       <p class="intro">
         J'apprends à créer des sites et des applications, du back-end au front-end.
+        Mon dernier stage : un outil de ticketing web chez Bernard Controls.
       </p>
       <p class="badge">Je recherche une alternance</p>
       <div class="boutons">
@@ -42,21 +44,26 @@
 
         <div>
           <p>
-            Je m'appelle <strong>Jass</strong>, étudiant en informatique.
-            J'aime créer des choses concrètes que les gens peuvent utiliser.
+            Je m'appelle <strong>Affane Jassim</strong>, étudiant de <strong>BTS SIO</strong> au lycée Saint-Rémi à Amiens.
           </p>
           <p>
-            Je m'intéresse aussi à la <strong>cybersécurité</strong> et
-            aux systèmes embarqués.
+            J'aime comprendre un problème, chercher une solution et la construire.
+            Je m'intéresse aussi à la <strong>cybersécurité</strong>
+            et aux systèmes embarqués.
+          </p>
+          <p>
+            En dehors des cours : jeux vidéo et lecture de mangas.
           </p>
         </div>
 
         <div class="carte">
           <h3>Formation</h3>
           <ul>
-            <li><span>2026</span> BTS SIO – Lycée ...</li>
-            <li><span>2025</span> DSP Intégrateur Web – CNAM</li>
-            <li><span>2024</span> Bac Maths/NSI</li>
+            <li><span>2027</span> BTS SIO – Lycée Saint-Rémi, Amiens</li>
+            <li><span>2026–2027</span> DEUST IOSI, 2e année – Cnam Paris</li>
+            <li><span>2026</span> Licence + Bachelor, 1re année, Intégrateur Web – Cnam Paris</li>
+            <li><span>2025–2026</span> BUT Génie Industriel et Maintenance – IUT de Saint-Denis</li>
+            <li><span>2025</span> Bac général (Maths, NSI) – Lycée Simone de Beauvoir</li>
           </ul>
         </div>
 
@@ -73,6 +80,8 @@
           <span class="tag">CSS</span>
           <span class="tag">JavaScript</span>
           <span class="tag">PHP</span>
+          <span class="tag">Python</span>
+          <span class="tag">C</span>
         </div>
 
         <div class="carte">
@@ -82,17 +91,62 @@
         </div>
 
         <div class="carte">
+          <h3>Systèmes et réseaux</h3>
+          <span class="tag">Systèmes et réseaux</span>
+          <span class="tag">Terminal</span>
+          <span class="tag">Docker</span>
+        </div>
+
+        <div class="carte">
           <h3>Outils</h3>
+          <span class="tag">Power Apps</span>
+          <span class="tag">Power Automate</span>
+          <span class="tag">Power Pages</span>
+          <span class="tag">SharePoint</span>
           <span class="tag">Git</span>
           <span class="tag">GitHub</span>
-          <span class="tag">Docker</span>
-          <span class="tag">Power Automate</span>
+          <span class="tag">Ticketing</span>
+        </div>
+
+        <div class="carte">
+          <h3>Savoir-être</h3>
+          <span class="tag">Autonomie</span>
+          <span class="tag">Esprit d'analyse</span>
+          <span class="tag">Esprit d'équipe</span>
+          <span class="tag">Rigueur</span>
+          <span class="tag">Organisation</span>
+          <span class="tag">Adaptation</span>
         </div>
 
       </div>
     </section>
 
-    <section id="projets">
+    <section id="experiences">
+      <h2>Expériences</h2>
+      <div class="grille">
+
+        <div class="carte">
+          <p class="date">Juin – juillet 2026</p>
+          <h3>Stage – Bernard Controls</h3>
+          <ul>
+            <li>Ticketing : POC avec interface web (HTML/CSS/JS) assistée par IA, sur Power Pages, reliée à SharePoint</li>
+            <li>Power Apps et Power Automate : optimisation de formules complexes, création de flux</li>
+            <li>Veille : guides, étude comparative d'architectures Cloud (Azure, GitHub Codespaces)</li>
+          </ul>
+        </div>
+
+        <div class="carte">
+          <p class="date">Août – septembre 2024</p>
+          <h3>Employé polyvalent (CDD) – Autolav</h3>
+          <ul>
+            <li>Entretien des machines automatiques</li>
+          </ul>
+        </div>
+
+      </div>
+    </section>
+
+    <section id="projets" class="fond-gris">
       <h2>Projets</h2>
       <p class="sous-titre">Clique sur un projet pour l'ouvrir.</p>
 
@@ -107,7 +161,7 @@
         </a>
 
         <a class="carte projet" href="#">
-          <p class="techno">PHP · MySQL</p>
+          <p class="techno">PHP · MariaDB</p>
           <h3>Mini-Blog</h3>
           <p>Un blog avec comptes utilisateurs, hébergé dans Docker.</p>
           <span class="tag">PHP</span>
@@ -121,26 +175,36 @@
           <p>Un site de café avec une partie administrateur.</p>
           <span class="tag">PHP</span>
           <span class="tag">MySQL</span>
+          <span class="tag">Docker</span>
+        </a>
+
+        <a class="carte projet" href="#">
+          <p class="techno">Power Pages · SharePoint</p>
+          <h3>Outil de ticketing</h3>
+          <p>Un outil web pour suivre les demandes de SAV, réalisé pendant mon stage.</p>
+          <span class="tag">HTML</span>
+          <span class="tag">CSS</span>
+          <span class="tag">JavaScript</span>
+          <span class="tag">Power Pages</span>
         </a>
 
       </div>
     </section>
 
-    <section id="contact" class="fond-gris">
+    <section id="contact">
       <h2>Contact</h2>
       <div class="carte">
-        <p>E-mail : <a id="email" href="mailto:ton.email@exemple.fr">ton.email@exemple.fr</a>
+        <p>E-mail : <a id="email" href="mailto:jassimaffane@gmail.com">jassimaffane@gmail.com</a>
           <button id="bouton-copier" class="bouton-petit">Copier</button>
         </p>
         <p>GitHub : <a href="https://github.com/jiji778">github.com/jiji778</a></p>
-        <p>LinkedIn : <a href="#">à compléter</a></p>
       </div>
     </section>
 
   </main>
 
   <footer>
-    <p>© <span id="annee">2026</span> Jass – Portfolio</p>
+    <p>© <span id="annee">2026</span> Affane Jassim – Portfolio</p>
   </footer>
 
   <button id="bouton-haut" title="Remonter">↑</button>
