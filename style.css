@@ -1,0 +1,284 @@
+:root {
+  --fond: #f8f5f0;
+  --fond-gris: #eeeae3;
+  --carte: #ffffff;
+  --tag: #fbf1dc;
+  --bordure: #dddddd;
+  --texte: #222222;
+  --texte-doux: #555555;
+  --accent: #a07828;
+}
+
+body.sombre {
+  --fond: #1a1814;
+  --fond-gris: #221f1a;
+  --carte: #2c2822;
+  --tag: #3d3426;
+  --bordure: #3a362f;
+  --texte: #f1ede4;
+  --texte-doux: #b8b2a5;
+  --accent: #d4a94a;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 70px;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: var(--fond);
+  color: var(--texte);
+  line-height: 1.6;
+}
+
+a {
+  color: var(--accent);
+}
+
+.menu {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  background: var(--fond);
+  border-bottom: 1px solid var(--bordure);
+}
+
+.logo {
+  font-size: 1.4rem;
+  font-weight: bold;
+  text-decoration: none;
+  color: var(--texte);
+}
+
+.menu nav a {
+  margin-left: 20px;
+  text-decoration: none;
+  color: var(--texte-doux);
+  font-size: 0.9rem;
+}
+
+.menu nav a:hover,
+.menu nav a.actif {
+  color: var(--accent);
+}
+
+.bouton-petit {
+  padding: 6px 14px;
+  border: 1px solid var(--bordure);
+  border-radius: 20px;
+  background: var(--carte);
+  color: var(--texte);
+  cursor: pointer;
+  font-size: 0.8rem;
+}
+
+.bouton-petit:hover {
+  border-color: var(--accent);
+}
+
+section {
+  padding: 70px 30px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.fond-gris {
+  max-width: none;
+  background: var(--fond-gris);
+}
+
+.fond-gris > * {
+  max-width: 940px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+h2 {
+  font-size: 2.2rem;
+  margin: 0 0 10px;
+}
+
+.sous-titre {
+  color: var(--texte-doux);
+  margin-bottom: 30px;
+}
+
+.accueil {
+  padding-top: 100px;
+}
+
+.petit-titre {
+  color: var(--accent);
+  font-weight: bold;
+}
+
+h1 {
+  font-size: 3.5rem;
+  line-height: 1.1;
+  margin: 10px 0 20px;
+}
+
+.intro {
+  max-width: 500px;
+  color: var(--texte-doux);
+}
+
+.badge {
+  display: inline-block;
+  padding: 8px 16px;
+  background: #e3ece6;
+  color: #2f6b4f;
+  border-radius: 30px;
+  font-size: 0.9rem;
+}
+
+.boutons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.bouton {
+  padding: 12px 24px;
+  border: 1px solid var(--bordure);
+  border-radius: 30px;
+  text-decoration: none;
+  color: var(--texte);
+  background: var(--carte);
+}
+
+.bouton-plein {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: white;
+}
+
+.bouton:hover {
+  opacity: 0.8;
+}
+
+.carte {
+  background: var(--carte);
+  padding: 24px;
+  border-radius: 16px;
+}
+
+.carte h3 {
+  margin-top: 0;
+  color: var(--accent);
+}
+
+.grille {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+.deux-colonnes {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+  margin-top: 20px;
+}
+
+.carte ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.carte li {
+  padding: 10px 0;
+  border-bottom: 1px solid var(--bordure);
+}
+
+.carte li span {
+  color: var(--accent);
+  font-weight: bold;
+  margin-right: 10px;
+}
+
+.tag {
+  display: inline-block;
+  padding: 4px 12px;
+  margin: 4px 4px 0 0;
+  background: var(--tag);
+  border-radius: 20px;
+  font-size: 0.85rem;
+}
+
+.projet {
+  display: block;
+  text-decoration: none;
+  color: var(--texte);
+  border: 1px solid transparent;
+}
+
+.projet:hover {
+  border-color: var(--accent);
+}
+
+.techno {
+  margin: 0;
+  color: var(--accent);
+  font-size: 0.8rem;
+  font-weight: bold;
+}
+
+.projet h3 {
+  margin: 5px 0 10px;
+  color: var(--texte);
+}
+
+footer {
+  text-align: center;
+  padding: 30px;
+  color: var(--texte-doux);
+  font-size: 0.9rem;
+}
+
+#bouton-haut {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  width: 44px;
+  height: 44px;
+  border: none;
+  border-radius: 50%;
+  background: var(--accent);
+  color: white;
+  font-size: 1.3rem;
+  cursor: pointer;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.3s;
+}
+
+#bouton-haut.visible {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+@media (max-width: 700px) {
+  .menu {
+    flex-direction: column;
+    gap: 8px;
+  }
+  .menu nav a {
+    margin: 0 8px;
+  }
+  h1 {
+    font-size: 2.5rem;
+  }
+}

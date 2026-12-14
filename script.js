@@ -1,0 +1,74 @@
+const boutonTheme = document.getElementById("bouton-theme");
+const boutonHaut = document.getElementById("bouton-haut");
+const boutonCopier = document.getElementById("bouton-copier");
+const liensMenu = document.querySelectorAll(".menu nav a");
+const sections = document.querySelectorAll("section");
+
+// Passe du mode clair au mode sombre (et inversement) et garde le choix
+function changerTheme() {
+  document.body.classList.toggle("sombre");
+  const estSombre = document.body.classList.contains("sombre");
+  boutonTheme.textContent = estSombre ? "Clair" : "Sombre";
+  localStorage.setItem("theme", estSombre ? "sombre" : "clair");
+}
+
+// Remet le thème choisi lors de la dernière visite
+function chargerTheme() {
+  if (localStorage.getItem("theme") === "sombre") {
+    document.body.classList.add("sombre");
+    boutonTheme.textContent = "Clair";
+  }
+}
+
+// Écrit l'année actuelle dans le pied de page
+function afficherAnnee() {
+  document.getElementById("annee").textContent = new Date().getFullYear();
+}
+
+// Colore dans le menu le lien de la section qu'on est en train de lire
+function surlignerMenu() {
+  let actuelle = "";
+  sections.forEach(function (section) {
+    if (window.scrollY >= section.offsetTop - 100) {
+      actuelle = section.id;
+    }
+  });
+  liensMenu.forEach(function (lien) {
+    lien.classList.toggle("actif", lien.getAttribute("href") === "#" + actuelle);
+  });
+}
+
+// Affiche le bouton "remonter" seulement quand on a descendu la page
+function gererBoutonHaut() {
+  boutonHaut.classList.toggle("visible", window.scrollY > 400);
+}
+
+// Remonte tout en haut de la page en douceur
+function remonter() {
+  window.scrollTo({ top: 0, behavior: "smooth" });
+}
+
+// Copie l'adresse e-mail dans le presse-papier
+function copierEmail() {
+  const email = document.getElementById("email").textContent;
+  navigator.clipboard.writeText(email);
+  boutonCopier.textContent = "Copié !";
+  setTimeout(function () {
+    boutonCopier.textContent = "Copier";
+  }, 2000);
+}
+
+// Lance les deux actions à chaque défilement de la page
+function auDefilement() {
+  surlignerMenu();
+  gererBoutonHaut();
+}
+
+boutonTheme.addEventListener("click", changerTheme);
+boutonHaut.addEventListener("click", remonter);
+boutonCopier.addEventListener("click", copierEmail);
+window.addEventListener("scroll", auDefilement);
+
+chargerTheme();
+afficherAnnee();
+auDefilement();

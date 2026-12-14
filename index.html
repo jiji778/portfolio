@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portfolio de Jass – BTS SIO</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="menu">
+    <a class="logo" href="#accueil">Jass.</a>
+    <nav>
+      <a href="#accueil">Accueil</a>
+      <a href="#apropos">À propos</a>
+      <a href="#competences">Compétences</a>
+      <a href="#projets">Projets</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button id="bouton-theme" class="bouton-petit">Sombre</button>
+  </header>
+
+  <main>
+
+    <section id="accueil" class="accueil">
+      <p class="petit-titre">Étudiant en BTS SIO</p>
+      <h1>Jass<br>Développeur web</h1>
+      <p class="intro">
+        J'apprends à créer des sites et des applications, du back-end au front-end.
+      </p>
+      <p class="badge">Je recherche une alternance</p>
+      <div class="boutons">
+        <a class="bouton bouton-plein" href="#projets">Voir mes projets</a>
+        <a class="bouton" href="cv/">Mon CV</a>
+        <a class="bouton" href="#contact">Me contacter</a>
+      </div>
+    </section>
+
+    <section id="apropos">
+      <h2>À propos</h2>
+      <div class="deux-colonnes">
+
+        <div>
+          <p>
+            Je m'appelle <strong>Jass</strong>, étudiant en informatique.
+            J'aime créer des choses concrètes que les gens peuvent utiliser.
+          </p>
+          <p>
+            Je m'intéresse aussi à la <strong>cybersécurité</strong> et
+            aux systèmes embarqués.
+          </p>
+        </div>
+
+        <div class="carte">
+          <h3>Formation</h3>
+          <ul>
+            <li><span>2026</span> BTS SIO – Lycée ...</li>
+            <li><span>2025</span> DSP Intégrateur Web – CNAM</li>
+            <li><span>2024</span> Bac Maths/NSI</li>
+          </ul>
+        </div>
+
+      </div>
+    </section>
+
+    <section id="competences" class="fond-gris">
+      <h2>Compétences</h2>
+      <div class="grille">
+
+        <div class="carte">
+          <h3>Langages</h3>
+          <span class="tag">HTML</span>
+          <span class="tag">CSS</span>
+          <span class="tag">JavaScript</span>
+          <span class="tag">PHP</span>
+        </div>
+
+        <div class="carte">
+          <h3>Bases de données</h3>
+          <span class="tag">MySQL</span>
+          <span class="tag">MariaDB</span>
+        </div>
+
+        <div class="carte">
+          <h3>Outils</h3>
+          <span class="tag">Git</span>
+          <span class="tag">GitHub</span>
+          <span class="tag">Docker</span>
+          <span class="tag">Power Automate</span>
+        </div>
+
+      </div>
+    </section>
+
+    <section id="projets">
+      <h2>Projets</h2>
+      <p class="sous-titre">Clique sur un projet pour l'ouvrir.</p>
+
+      <div class="grille">
+
+        <a class="carte projet" href="boulangerie/">
+          <p class="techno">HTML · CSS</p>
+          <h3>Site de boulangerie</h3>
+          <p>Un site vitrine pour une boulangerie. Premier projet de mise en page.</p>
+          <span class="tag">HTML</span>
+          <span class="tag">CSS</span>
+        </a>
+
+        <a class="carte projet" href="#">
+          <p class="techno">PHP · MySQL</p>
+          <h3>Mini-Blog</h3>
+          <p>Un blog avec comptes utilisateurs, hébergé dans Docker.</p>
+          <span class="tag">PHP</span>
+          <span class="tag">MariaDB</span>
+          <span class="tag">Docker</span>
+        </a>
+
+        <a class="carte projet" href="#">
+          <p class="techno">PHP · MySQL</p>
+          <h3>Café Jassim</h3>
+          <p>Un site de café avec une partie administrateur.</p>
+          <span class="tag">PHP</span>
+          <span class="tag">MySQL</span>
+        </a>
+
+      </div>
+    </section>
+
+    <section id="contact" class="fond-gris">
+      <h2>Contact</h2>
+      <div class="carte">
+        <p>E-mail : <a id="email" href="mailto:ton.email@exemple.fr">ton.email@exemple.fr</a>
+          <button id="bouton-copier" class="bouton-petit">Copier</button>
+        </p>
+        <p>GitHub : <a href="https://github.com/jiji778">github.com/jiji778</a></p>
+        <p>LinkedIn : <a href="#">à compléter</a></p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>© <span id="annee">2026</span> Jass – Portfolio</p>
+  </footer>
+
+  <button id="bouton-haut" title="Remonter">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
