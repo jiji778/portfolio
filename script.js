@@ -34,16 +34,6 @@ function faireApparaitre(entrees) {
   });
 }
 
-// Affiche la lettre dans la langue choisie (français ou anglais)
-function changerLangue(evenement) {
-  const langue = evenement.target.dataset.langue;
-  document.querySelectorAll(".onglet").forEach(function (bouton) {
-    bouton.classList.toggle("actif", bouton === evenement.target);
-  });
-  document.getElementById("lettre-fr").hidden = langue !== "fr";
-  document.getElementById("lettre-en").hidden = langue !== "en";
-}
-
 // Colore dans le menu le lien de la section qu'on est en train de lire
 function surlignerMenu() {
   let actuelle = "";
@@ -91,9 +81,6 @@ document.querySelectorAll(".apparait").forEach(function (bloc) {
 boutonTheme.addEventListener("click", changerTheme);
 boutonHaut.addEventListener("click", remonter);
 boutonCopier.addEventListener("click", copierEmail);
-document.querySelectorAll(".onglet").forEach(function (bouton) {
-  bouton.addEventListener("click", changerLangue);
-});
 window.addEventListener("scroll", auDefilement);
 
 chargerTheme();
