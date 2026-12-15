@@ -3,6 +3,10 @@ const boutonHaut = document.getElementById("bouton-haut");
 const boutonCopier = document.getElementById("bouton-copier");
 const liensMenu = document.querySelectorAll(".menu nav a");
 const sections = document.querySelectorAll("section");
+const mots = ["marchent vraiment.", "simplifient le quotidien.", "donnent envie d'être utilisés."];
+let indexMot = 0;
+let indexLettre = 0;
+let enTrainDEffacer = false;
 
 // Passe du mode clair au mode sombre (et inversement) et garde le choix
 function changerTheme() {
@@ -23,6 +27,48 @@ function chargerTheme() {
 // Écrit l'année actuelle dans le pied de page
 function afficherAnnee() {
   document.getElementById("annee").textContent = new Date().getFullYear();
+}
+
+// Écrit puis efface les phrases de l'accueil lettre par lettre
+function effetMachine() {
+  const mot = mots[indexMot];
+  const zone = document.getElementById("machine");
+  if (enTrainDEffacer) {
+    indexLettre--;
+  } else {
+    indexLettre++;
+  }
+  zone.textContent = mot.slice(0, indexLettre);
+
+  let delai = enTrainDEffacer ? 40 : 80;
+  if (!enTrainDEffacer && indexLettre === mot.length) {
+    enTrainDEffacer = true;
+    delai = 1800;
+  } else if (enTrainDEffacer && indexLettre === 0) {
+    enTrainDEffacer = false;
+    indexMot = (indexMot + 1) % mots.length;
+    delai = 400;
+  }
+  setTimeout(effetMachine, delai);
+}
+
+// Fait apparaître en douceur chaque bloc quand il entre dans l'écran
+function faireApparaitre(entrees) {
+  entrees.forEach(function (entree) {
+    if (entree.isIntersecting) {
+      entree.target.classList.add("visible");
+    }
+  });
+}
+
+// Affiche la lettre dans la langue choisie (français ou anglais)
+function changerLangue(evenement) {
+  const langue = evenement.target.dataset.langue;
+  document.querySelectorAll(".onglet").forEach(function (bouton) {
+    bouton.classList.toggle("actif", bouton === evenement.target);
+  });
+  document.getElementById("lettre-fr").hidden = langue !== "fr";
+  document.getElementById("lettre-en").hidden = langue !== "en";
 }
 
 // Colore dans le menu le lien de la section qu'on est en train de lire
@@ -64,11 +110,20 @@ function auDefilement() {
   gererBoutonHaut();
 }
 
+const observateur = new IntersectionObserver(faireApparaitre, { threshold: 0.15 });
+document.querySelectorAll(".apparait").forEach(function (bloc) {
+  observateur.observe(bloc);
+});
+
 boutonTheme.addEventListener("click", changerTheme);
 boutonHaut.addEventListener("click", remonter);
 boutonCopier.addEventListener("click", copierEmail);
+document.querySelectorAll(".onglet").forEach(function (bouton) {
+  bouton.addEventListener("click", changerLangue);
+});
 window.addEventListener("scroll", auDefilement);
 
 chargerTheme();
 afficherAnnee();
+effetMachine();
 auDefilement();
