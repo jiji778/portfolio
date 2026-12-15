@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Affane Jassim – Portfolio BTS SIO</title>
+  <title>Affane Jassim – Portfolio</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -12,10 +12,11 @@
     <a class="logo" href="#accueil">AJ.</a>
     <nav>
       <a href="#accueil">Accueil</a>
-      <a href="#apropos">À propos</a>
-      <a href="#competences">Compétences</a>
-      <a href="#experiences">Expériences</a>
+      <a href="#cv">CV</a>
+      <a href="#lettre">Lettre</a>
+      <a href="#tps">TPs</a>
       <a href="#projets">Projets</a>
+      <a href="#veille">Veille</a>
       <a href="#contact">Contact</a>
     </nav>
     <button id="bouton-theme" class="bouton-petit">Sombre</button>
@@ -25,38 +26,22 @@
 
     <section id="accueil" class="accueil">
       <p class="petit-titre">Étudiant en informatique · BTS SIO</p>
-      <h1>Affane Jassim<br>Développeur web</h1>
-      <p class="intro">
-        J'apprends à créer des sites et des applications, du back-end au front-end.
-        Mon dernier stage : un outil de ticketing web chez Bernard Controls.
-      </p>
+      <h1>Affane Jassim</h1>
+      <p class="accroche">Je crée des sites et des applications qui <span id="machine"></span><span class="curseur">|</span></p>
+      <p class="intro">Du back-end au front-end, j'aime transformer un besoin en outil qui fonctionne.</p>
       <div class="boutons">
         <a class="bouton bouton-plein" href="#projets">Voir mes projets</a>
-        <a class="bouton" href="cv/">Mon CV</a>
+        <a class="bouton" href="cv.pdf" download>Télécharger mon CV</a>
         <a class="bouton" href="#contact">Me contacter</a>
       </div>
     </section>
 
-    <section id="apropos">
-      <h2>À propos</h2>
+    <section id="cv" class="fond-gris">
+      <h2>CV</h2>
+      <p class="sous-titre">Mon parcours en un coup d'œil. <a href="cv.pdf" download>Télécharger la version PDF</a></p>
+
       <div class="deux-colonnes">
-
-        <div>
-          <p>
-            Je m'appelle <strong>Affane Jassim</strong>, étudiant en informatique au Cnam.
-            Je prépare mon entrée en <strong>BTS SIO</strong> au lycée Saint-Rémi à Amiens.
-          </p>
-          <p>
-            J'aime comprendre un problème, chercher une solution et la construire.
-            Je m'intéresse aussi à la <strong>cybersécurité</strong>
-            et aux systèmes embarqués.
-          </p>
-          <p>
-            En dehors des cours : jeux vidéo et lecture de mangas.
-          </p>
-        </div>
-
-        <div class="carte">
+        <div class="carte apparait">
           <h3>Formation</h3>
           <ul>
             <li><span>2027</span> BTS SIO – Lycée Saint-Rémi, Amiens</li>
@@ -67,148 +52,185 @@
           </ul>
         </div>
 
-      </div>
-    </section>
-
-    <section id="competences" class="fond-gris">
-      <h2>Compétences</h2>
-      <div class="grille">
-
-        <div class="carte">
-          <h3>Langages</h3>
-          <span class="tag">HTML</span>
-          <span class="tag">CSS</span>
-          <span class="tag">JavaScript</span>
-          <span class="tag">PHP</span>
-          <span class="tag">Python</span>
-          <span class="tag">C</span>
+        <div class="carte apparait">
+          <h3>Expériences</h3>
+          <ul>
+            <li><span>Juin–juil. 2026</span> Stage – Bernard Controls : outil de ticketing web, Power Apps, Power Automate, veille Cloud</li>
+            <li><span>Août–sept. 2024</span> Employé polyvalent (CDD) – Autolav</li>
+          </ul>
         </div>
 
-        <div class="carte">
-          <h3>Bases de données</h3>
-          <span class="tag">MySQL</span>
-          <span class="tag">MariaDB</span>
+        <div class="carte apparait">
+          <h3>Compétences</h3>
+          <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span>
+          <span class="tag">PHP</span><span class="tag">Python</span><span class="tag">C</span>
+          <span class="tag">MySQL</span><span class="tag">MariaDB</span><span class="tag">Docker</span>
+          <span class="tag">Git</span><span class="tag">GitHub</span><span class="tag">Terminal</span>
+          <span class="tag">Power Apps</span><span class="tag">Power Automate</span><span class="tag">SharePoint</span>
         </div>
 
-        <div class="carte">
-          <h3>Systèmes et réseaux</h3>
-          <span class="tag">Systèmes et réseaux</span>
-          <span class="tag">Terminal</span>
-          <span class="tag">Docker</span>
-        </div>
-
-        <div class="carte">
-          <h3>Outils</h3>
-          <span class="tag">Power Apps</span>
-          <span class="tag">Power Automate</span>
-          <span class="tag">Power Pages</span>
-          <span class="tag">SharePoint</span>
-          <span class="tag">Git</span>
-          <span class="tag">GitHub</span>
-          <span class="tag">Ticketing</span>
-        </div>
-
-        <div class="carte">
+        <div class="carte apparait">
           <h3>Savoir-être</h3>
-          <span class="tag">Autonomie</span>
-          <span class="tag">Esprit d'analyse</span>
-          <span class="tag">Esprit d'équipe</span>
-          <span class="tag">Rigueur</span>
-          <span class="tag">Organisation</span>
-          <span class="tag">Adaptation</span>
+          <span class="tag">Autonomie</span><span class="tag">Esprit d'analyse</span>
+          <span class="tag">Esprit d'équipe</span><span class="tag">Rigueur</span>
+          <span class="tag">Organisation</span><span class="tag">Adaptation</span>
+          <h3 class="espace">Loisirs</h3>
+          <span class="tag">Jeux vidéo</span><span class="tag">Lecture de mangas</span>
         </div>
-
       </div>
     </section>
 
-    <section id="experiences">
-      <h2>Expériences</h2>
-      <div class="grille">
+    <section id="lettre">
+      <h2>Lettre de motivation</h2>
+      <p class="sous-titre">Candidature pour un stage en développement web et informatique.</p>
 
-        <div class="carte">
-          <p class="date">Juin – juillet 2026</p>
-          <h3>Stage – Bernard Controls</h3>
-          <ul>
-            <li>Ticketing : POC avec interface web (HTML/CSS/JS) assistée par IA, sur Power Pages, reliée à SharePoint</li>
-            <li>Power Apps et Power Automate : optimisation de formules complexes, création de flux</li>
-            <li>Veille : guides, étude comparative d'architectures Cloud (Azure, GitHub Codespaces)</li>
-          </ul>
-        </div>
+      <div class="onglets">
+        <button class="bouton-petit onglet actif" data-langue="fr">Français</button>
+        <button class="bouton-petit onglet" data-langue="en">English</button>
+      </div>
 
-        <div class="carte">
-          <p class="date">Août – septembre 2024</p>
-          <h3>Employé polyvalent (CDD) – Autolav</h3>
-          <ul>
-            <li>Entretien des machines automatiques</li>
-          </ul>
-        </div>
+      <div class="carte lettre-texte" id="lettre-fr">
+        <p>Madame, Monsieur,</p>
+        <p>Étudiant en informatique au Cnam (DEUST IOSI, technicien en développement, sécurité et exploitation) et futur étudiant en BTS SIO au lycée Saint-Rémi à Amiens, je souhaite effectuer un stage au sein de votre entreprise afin de mettre mes compétences en pratique et d'en acquérir de nouvelles.</p>
+        <p>Ma formation m'a permis de construire des bases solides en HTML, CSS, JavaScript, PHP, bases de données (MySQL, MariaDB), ainsi qu'en systèmes et réseaux. J'ai réalisé plusieurs projets : un site de commande pour une boulangerie en PHP/MySQL, un mini-blog et un site de café déployés avec Docker, et plusieurs pages web responsives en HTML/CSS.</p>
+        <p>Lors de mon stage chez Bernard Controls (juin-juillet 2026), j'ai conçu un outil de ticketing web (HTML/CSS/JS) sur Power Pages, relié à SharePoint, et j'ai optimisé des formules Power Apps et créé des flux Power Automate. J'y ai aussi rédigé des guides et mené une étude comparative d'architectures Cloud. Cette expérience m'a appris à analyser un besoin, à travailler en autonomie et à documenter mon travail.</p>
+        <p>Rigoureux, curieux et à l'aise en équipe, je m'intéresse aussi beaucoup à la cybersécurité. Je suis motivé pour apprendre vite et pour participer concrètement aux projets que vous me confierez.</p>
+        <p>Je serais ravi de vous présenter mon parcours lors d'un entretien. Dans l'attente de votre réponse, je vous prie d'agréer, Madame, Monsieur, l'expression de mes salutations distinguées.</p>
+        <p><strong>Affane Jassim</strong></p>
+        <a class="bouton bouton-plein" href="lettres/lettre-motivation-fr.pdf" download>Télécharger en PDF</a>
+      </div>
 
+      <div class="carte lettre-texte" id="lettre-en" hidden>
+        <p>Dear Sir or Madam,</p>
+        <p>I am a computer science student at the Cnam (DEUST IOSI, a degree in development, security and operations) and I will soon start a BTS SIO (IT services) at Lycée Saint-Rémi in Amiens. I am writing to apply for an internship in your company, so that I can put my skills into practice and learn new ones.</p>
+        <p>My studies gave me solid foundations in HTML, CSS, JavaScript, PHP, databases (MySQL, MariaDB), and systems and networks. I have built several projects: an ordering website for a bakery in PHP/MySQL, a mini-blog and a coffee shop website deployed with Docker, and several responsive web pages in HTML/CSS.</p>
+        <p>During my internship at Bernard Controls (June-July 2026), I built a web ticketing tool (HTML/CSS/JS) on Power Pages connected to SharePoint, optimised Power Apps formulas and created Power Automate flows. I also wrote user guides and carried out a comparative study of Cloud architectures. This experience taught me to analyse a need, work independently and document my work.</p>
+        <p>Rigorous, curious and a good team player, I am also very interested in cybersecurity. I am eager to learn quickly and to contribute to the projects you give me.</p>
+        <p>I would be delighted to discuss my background with you in an interview. Thank you for your time and consideration.</p>
+        <p>Yours faithfully,<br><strong>Affane Jassim</strong></p>
+        <a class="bouton bouton-plein" href="lettres/cover-letter-en.pdf" download>Download as PDF</a>
       </div>
     </section>
 
-    <section id="projets" class="fond-gris">
+    <section id="tps" class="fond-gris">
+      <h2>TPs</h2>
+      <p class="sous-titre">Clique sur un TP pour voir ma contribution étape par étape.</p>
+
+      <details class="carte apparait">
+        <summary>TP1 à TP4 – Programmation Web (Cnam) <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">Bootstrap</span><span class="tag">JavaScript</span></summary>
+        <ol>
+          <li>TP1 : écrire la structure d'une page en HTML et la mettre en forme en CSS.</li>
+          <li>TP2 : refaire la mise en page avec Bootstrap (grille, composants, responsive).</li>
+          <li>TP3 : ajouter de l'interactivité avec JavaScript (événements, modification de la page).</li>
+          <li>TP4 : assembler le tout dans un mini-site dynamique.</li>
+        </ol>
+      </details>
+
+      <details class="carte apparait">
+        <summary>TP Grid responsive – pages de recettes <span class="tag">HTML</span><span class="tag">CSS Grid</span></summary>
+        <ol>
+          <li>Créer une page d'accueil de recettes avec une grille CSS Grid.</li>
+          <li>Faire une page par recette (gratin, tarte, salade, lasagnes…).</li>
+          <li>Adapter la grille aux petits écrans avec des règles responsive.</li>
+        </ol>
+        <p><a href="tp6-grid-responsive/recettes.html">Ouvrir le TP</a></p>
+      </details>
+
+      <details class="carte apparait">
+        <summary>TP5 – Mini-Blog <span class="tag">PHP</span><span class="tag">PDO</span><span class="tag">MariaDB</span><span class="tag">Docker</span></summary>
+        <ol>
+          <li>Lancer l'environnement avec Docker (site, base MariaDB, phpMyAdmin).</li>
+          <li>Écrire les pages en PHP procédural avec des requêtes PDO.</li>
+          <li>Créer l'inscription, la connexion et la création d'articles.</li>
+          <li>Limiter la modification et la suppression aux articles de leur auteur.</li>
+          <li>Ajouter des comptes de démonstration (seed.sql) et rédiger un README avec 5 tests, tous validés.</li>
+        </ol>
+      </details>
+
+      <details class="carte apparait">
+        <summary>TP6 – Café Jassim <span class="tag">PHP</span><span class="tag">MySQL</span><span class="tag">Docker</span></summary>
+        <ol>
+          <li>Concevoir la base de données (schema.sql) et des données de test (seed.sql).</li>
+          <li>Développer le site d'un café étudiant fictif avec une partie administrateur.</li>
+          <li>Déployer l'ensemble avec Docker (site, admin, phpMyAdmin).</li>
+          <li>Rédiger un tableau de 17 tests d'acceptation et une synthèse personnelle.</li>
+        </ol>
+      </details>
+    </section>
+
+    <section id="projets">
       <h2>Projets</h2>
-      <p class="sous-titre">Clique sur un projet pour l'ouvrir.</p>
+      <p class="sous-titre">Mon rôle et mes contributions, étape par étape.</p>
 
       <div class="grille">
 
-        <a class="carte projet" href="tp6-grid-responsive/recettes.html">
-          <img src="tp6-grid-responsive/apercu.png" alt="Aperçu du TP6 Grid responsive">
-          <div class="projet-texte">
-            <p class="techno">HTML · CSS</p>
-            <h3>TP6 – Grid responsive</h3>
-            <p>Une page qui s'adapte à toutes les tailles d'écran, faite uniquement en HTML et CSS Grid.</p>
-            <span class="tag">HTML</span>
-            <span class="tag">CSS</span>
-            <span class="tag">CSS Grid</span>
-          </div>
-        </a>
-
-        <a class="carte projet" href="https://github.com/jiji778/portfolio/tree/main/boulangerie" target="_blank" rel="noopener">
+        <div class="carte projet apparait">
           <img src="boulangerie/apercu.png" alt="Aperçu du site de boulangerie">
           <div class="projet-texte">
             <p class="techno">PHP · MySQL</p>
             <h3>Site de boulangerie</h3>
-            <p>Un site de commande pour une boulangerie : catalogue, panier, comptes clients et espace administrateur. Code à consulter sur GitHub.</p>
-            <span class="tag">PHP</span>
-            <span class="tag">MySQL</span>
-            <span class="tag">CSS</span>
+            <ol>
+              <li>Créer la base de données (produits, clients, commandes).</li>
+              <li>Développer le catalogue, le panier et la validation de commande.</li>
+              <li>Ajouter l'inscription et la connexion des clients.</li>
+              <li>Créer l'espace administrateur (produits et commandes).</li>
+              <li>Mettre en forme le site avec CSS.</li>
+            </ol>
+            <a href="https://github.com/jiji778/portfolio/tree/main/boulangerie" target="_blank" rel="noopener">Voir le code sur GitHub</a>
           </div>
-        </a>
+        </div>
 
-        <a class="carte projet" href="#">
+        <div class="carte projet apparait">
           <div class="projet-texte">
-            <p class="techno">PHP · MariaDB</p>
-            <h3>Mini-Blog</h3>
-            <p>Un blog avec comptes utilisateurs, hébergé dans Docker.</p>
-            <span class="tag">PHP</span>
-            <span class="tag">MariaDB</span>
-            <span class="tag">Docker</span>
+            <p class="techno">Power Pages · SharePoint · Stage</p>
+            <h3>Outil de ticketing (Bernard Controls)</h3>
+            <ol>
+              <li>Définir le besoin : suivre les demandes de SAV.</li>
+              <li>Réaliser un POC d'interface web en HTML/CSS/JS sur Power Pages, avec l'aide de l'IA.</li>
+              <li>Relier l'interface à SharePoint.</li>
+              <li>Créer des flux Power Automate et optimiser des formules Power Apps.</li>
+              <li>Rédiger des guides d'utilisation.</li>
+            </ol>
+            <p class="note">Outil interne à l'entreprise : pas de démo publique.</p>
           </div>
-        </a>
+        </div>
 
-        <a class="carte projet" href="#">
+        <div class="carte projet apparait">
           <div class="projet-texte">
-            <p class="techno">PHP · MySQL</p>
-            <h3>Café Jassim</h3>
-            <p>Un site de café avec une partie administrateur.</p>
-            <span class="tag">PHP</span>
-            <span class="tag">MySQL</span>
-            <span class="tag">Docker</span>
+            <p class="techno">HTML · CSS · JavaScript · Groupe</p>
+            <h3>MediSecure (oral de bioéthique)</h3>
+            <ol>
+              <li>Choisir en groupe de 4 un exemple d'application médicale.</li>
+              <li>Réaliser un site support pour l'oral en HTML, CSS et JavaScript.</li>
+              <li>Présenter le projet à l'oral (10 minutes).</li>
+            </ol>
           </div>
-        </a>
+        </div>
 
-        <a class="carte projet" href="#">
-          <div class="projet-texte">
-            <p class="techno">Power Pages · SharePoint</p>
-            <h3>Outil de ticketing</h3>
-            <p>Un outil web pour suivre les demandes de SAV, réalisé pendant mon stage.</p>
-            <span class="tag">HTML</span>
-            <span class="tag">CSS</span>
-            <span class="tag">JavaScript</span>
-            <span class="tag">Power Pages</span>
-          </div>
-        </a>
+      </div>
+    </section>
+
+    <section id="veille" class="fond-gris">
+      <h2>Veille technologique</h2>
+      <p class="sous-titre">Deux thèmes suivis régulièrement.</p>
+
+      <div class="grille">
+
+        <div class="carte apparait">
+          <h3>Thème 1 – Cybersécurité</h3>
+          <p><strong>Pourquoi :</strong> un site ou une application doit protéger les données de ses utilisateurs.</p>
+          <p><strong>Sources suivies :</strong> ANSSI, Cybermalveillance.gouv.fr, cours Cisco Networking Academy.</p>
+          <p><strong>Résultats :</strong> le phishing et les mots de passe faibles restent les premières causes d'attaque. Les protections de base (mots de passe hachés, requêtes préparées PDO, double authentification) bloquent déjà beaucoup d'attaques.</p>
+          <p><strong>Analyse :</strong> j'applique ces réflexes dans mes TPs (requêtes préparées, droits sur les articles) et je les teste dans mes tableaux de tests.</p>
+        </div>
+
+        <div class="carte apparait">
+          <h3>Thème 2 – IA et développement</h3>
+          <p><strong>Pourquoi :</strong> l'IA change la façon de coder et d'automatiser les tâches.</p>
+          <p><strong>Sources suivies :</strong> documentation Microsoft Power Platform, blogs techniques, retours de mon stage.</p>
+          <p><strong>Résultats :</strong> l'IA accélère la création d'un prototype (mon POC de ticketing), mais elle fait des erreurs qu'il faut repérer.</p>
+          <p><strong>Analyse :</strong> elle aide à démarrer, mais comprendre le code reste indispensable pour le tester, le corriger et le sécuriser.</p>
+        </div>
 
       </div>
     </section>
