@@ -27,7 +27,7 @@
     <section id="accueil" class="accueil">
       <p class="petit-titre">Étudiant en informatique · BTS SIO</p>
       <h1>Affane Jassim</h1>
-      <p class="accroche">Je crée des sites et des applications qui <span id="machine"></span><span class="curseur">|</span></p>
+      <p class="accroche">Je crée des sites et des applications qui simplifient le quotidien.</p>
       <p class="intro">Du back-end au front-end, j'aime transformer un besoin en outil qui fonctionne.</p>
       <div class="boutons">
         <a class="bouton bouton-plein" href="#projets">Voir mes projets</a>
@@ -114,47 +114,56 @@
 
     <section id="tps" class="fond-gris">
       <h2>TPs</h2>
-      <p class="sous-titre">Clique sur un TP pour voir ma contribution étape par étape.</p>
+      <p class="sous-titre">Clique sur un TP pour voir ma contribution, puis ouvre-le pour le tester.</p>
 
       <details class="carte apparait">
-        <summary>TP1 à TP4 – Programmation Web (Cnam) <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">Bootstrap</span><span class="tag">JavaScript</span></summary>
+        <summary>TP2 – HTML <span class="tag">HTML</span></summary>
         <ol>
-          <li>TP1 : écrire la structure d'une page en HTML et la mettre en forme en CSS.</li>
-          <li>TP2 : refaire la mise en page avec Bootstrap (grille, composants, responsive).</li>
-          <li>TP3 : ajouter de l'interactivité avec JavaScript (événements, modification de la page).</li>
-          <li>TP4 : assembler le tout dans un mini-site dynamique.</li>
+          <li>Écrire la structure de la page avec les balises HTML.</li>
+          <li>Ajouter les titres, paragraphes, listes et liens demandés.</li>
+          <li>Vérifier le rendu dans le navigateur.</li>
         </ol>
+        <p><a href="Affane-jassim-tp2-html/index.html">Ouvrir le TP2</a></p>
       </details>
 
       <details class="carte apparait">
-        <summary>TP Grid responsive – pages de recettes <span class="tag">HTML</span><span class="tag">CSS Grid</span></summary>
+        <summary>TP3 – CSS <span class="tag">CSS</span></summary>
+        <ol>
+          <li>Relier une feuille de style CSS à la page.</li>
+          <li>Mettre en forme les textes, les couleurs et les espacements.</li>
+          <li>Organiser la mise en page des blocs.</li>
+        </ol>
+        <p><a href="affane_jassim-tp3-css/index.html">Ouvrir le TP3</a></p>
+      </details>
+
+      <details class="carte apparait">
+        <summary>TP4 – HTML et CSS <span class="tag">HTML</span><span class="tag">CSS</span></summary>
+        <ol>
+          <li>Construire les pages en HTML.</li>
+          <li>Les mettre en forme avec une feuille CSS commune.</li>
+          <li>Tester l'affichage et corriger les défauts.</li>
+        </ol>
+        <p><a href="affane-jassim-TP4-htmlcss/index.html">Ouvrir le TP4</a></p>
+      </details>
+
+      <details class="carte apparait">
+        <summary>TP5 – HTML et CSS <span class="tag">HTML</span><span class="tag">CSS</span></summary>
+        <ol>
+          <li>Construire les pages en HTML.</li>
+          <li>Les mettre en forme avec une feuille CSS commune.</li>
+          <li>Tester l'affichage et corriger les défauts.</li>
+        </ol>
+        <p><a href="affane-jassim-tp5-htmlcss/index.html">Ouvrir le TP5</a></p>
+      </details>
+
+      <details class="carte apparait">
+        <summary>TP6 – Grid responsive (recettes) <span class="tag">HTML</span><span class="tag">CSS Grid</span></summary>
         <ol>
           <li>Créer une page d'accueil de recettes avec une grille CSS Grid.</li>
           <li>Faire une page par recette (gratin, tarte, salade, lasagnes…).</li>
           <li>Adapter la grille aux petits écrans avec des règles responsive.</li>
         </ol>
-        <p><a href="tp6-grid-responsive/recettes.html">Ouvrir le TP</a></p>
-      </details>
-
-      <details class="carte apparait">
-        <summary>TP5 – Mini-Blog <span class="tag">PHP</span><span class="tag">PDO</span><span class="tag">MariaDB</span><span class="tag">Docker</span></summary>
-        <ol>
-          <li>Lancer l'environnement avec Docker (site, base MariaDB, phpMyAdmin).</li>
-          <li>Écrire les pages en PHP procédural avec des requêtes PDO.</li>
-          <li>Créer l'inscription, la connexion et la création d'articles.</li>
-          <li>Limiter la modification et la suppression aux articles de leur auteur.</li>
-          <li>Ajouter des comptes de démonstration (seed.sql) et rédiger un README avec 5 tests, tous validés.</li>
-        </ol>
-      </details>
-
-      <details class="carte apparait">
-        <summary>TP6 – Café Jassim <span class="tag">PHP</span><span class="tag">MySQL</span><span class="tag">Docker</span></summary>
-        <ol>
-          <li>Concevoir la base de données (schema.sql) et des données de test (seed.sql).</li>
-          <li>Développer le site d'un café étudiant fictif avec une partie administrateur.</li>
-          <li>Déployer l'ensemble avec Docker (site, admin, phpMyAdmin).</li>
-          <li>Rédiger un tableau de 17 tests d'acceptation et une synthèse personnelle.</li>
-        </ol>
+        <p><a href="tp6-grid-responsive/recettes.html">Ouvrir le TP6</a></p>
       </details>
     </section>
 
@@ -182,28 +191,16 @@
 
         <div class="carte projet apparait">
           <div class="projet-texte">
-            <p class="techno">Power Pages · SharePoint · Stage</p>
-            <h3>Outil de ticketing (Bernard Controls)</h3>
+            <p class="techno">Web app · Stage Bernard Controls</p>
+            <h3>Outil de ticketing</h3>
             <ol>
               <li>Définir le besoin : suivre les demandes de SAV.</li>
-              <li>Réaliser un POC d'interface web en HTML/CSS/JS sur Power Pages, avec l'aide de l'IA.</li>
-              <li>Relier l'interface à SharePoint.</li>
+              <li>Réaliser un POC d'interface web en HTML/CSS/JS, avec l'aide de l'IA.</li>
+              <li>Relier l'interface à SharePoint avec Power Platform.</li>
               <li>Créer des flux Power Automate et optimiser des formules Power Apps.</li>
               <li>Rédiger des guides d'utilisation.</li>
             </ol>
-            <p class="note">Outil interne à l'entreprise : pas de démo publique.</p>
-          </div>
-        </div>
-
-        <div class="carte projet apparait">
-          <div class="projet-texte">
-            <p class="techno">HTML · CSS · JavaScript · Groupe</p>
-            <h3>MediSecure (oral de bioéthique)</h3>
-            <ol>
-              <li>Choisir en groupe de 4 un exemple d'application médicale.</li>
-              <li>Réaliser un site support pour l'oral en HTML, CSS et JavaScript.</li>
-              <li>Présenter le projet à l'oral (10 minutes).</li>
-            </ol>
+            <a href="ticketing-swa-main/index.html">Tester l'outil</a>
           </div>
         </div>
 
@@ -221,7 +218,7 @@
           <p><strong>Pourquoi :</strong> un site ou une application doit protéger les données de ses utilisateurs.</p>
           <p><strong>Sources suivies :</strong> ANSSI, Cybermalveillance.gouv.fr, cours Cisco Networking Academy.</p>
           <p><strong>Résultats :</strong> le phishing et les mots de passe faibles restent les premières causes d'attaque. Les protections de base (mots de passe hachés, requêtes préparées PDO, double authentification) bloquent déjà beaucoup d'attaques.</p>
-          <p><strong>Analyse :</strong> j'applique ces réflexes dans mes TPs (requêtes préparées, droits sur les articles) et je les teste dans mes tableaux de tests.</p>
+          <p><strong>Analyse :</strong> j'essaie d'appliquer ces réflexes dans mes projets PHP (mots de passe, accès administrateur) et de les tester.</p>
         </div>
 
         <div class="carte apparait">
