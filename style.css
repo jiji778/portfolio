@@ -315,17 +315,7 @@ footer {
 
 .accroche {
   font-size: 1.6rem;
-  min-height: 2.4em;
   max-width: 600px;
-}
-
-.curseur {
-  color: var(--accent);
-  animation: clignote 1s infinite;
-}
-
-@keyframes clignote {
-  50% { opacity: 0; }
 }
 
 .apparait {
