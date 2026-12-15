@@ -312,3 +312,82 @@ footer {
   object-position: top;
   background: var(--tag);
 }
+
+.accroche {
+  font-size: 1.6rem;
+  min-height: 2.4em;
+  max-width: 600px;
+}
+
+.curseur {
+  color: var(--accent);
+  animation: clignote 1s infinite;
+}
+
+@keyframes clignote {
+  50% { opacity: 0; }
+}
+
+.apparait {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.6s, transform 0.6s;
+}
+
+.apparait.visible {
+  opacity: 1;
+  transform: none;
+}
+
+.espace {
+  margin-top: 20px;
+}
+
+.onglets {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.onglet.actif {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: white;
+}
+
+.lettre-texte[hidden] {
+  display: none;
+}
+
+.lettre-texte .bouton {
+  display: inline-block;
+  margin-top: 10px;
+}
+
+details.carte {
+  margin-bottom: 14px;
+}
+
+details summary {
+  cursor: pointer;
+  font-weight: bold;
+}
+
+details ol,
+.projet ol {
+  padding-left: 20px;
+}
+
+.note {
+  color: var(--texte-doux);
+  font-size: 0.9rem;
+  font-style: italic;
+}
+
+@media (max-width: 700px) {
+  .menu nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}
