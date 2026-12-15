@@ -1,393 +1,129 @@
-:root {
-  --fond: #f8f5f0;
-  --fond-gris: #eeeae3;
-  --carte: #ffffff;
-  --tag: #fbf1dc;
-  --bordure: #dddddd;
-  --texte: #222222;
-  --texte-doux: #555555;
-  --accent: #a07828;
+const boutonTheme = document.getElementById("bouton-theme");
+const boutonHaut = document.getElementById("bouton-haut");
+const boutonCopier = document.getElementById("bouton-copier");
+const liensMenu = document.querySelectorAll(".menu nav a");
+const sections = document.querySelectorAll("section");
+const mots = ["marchent vraiment.", "simplifient le quotidien.", "donnent envie d'être utilisés."];
+let indexMot = 0;
+let indexLettre = 0;
+let enTrainDEffacer = false;
+
+// Passe du mode clair au mode sombre (et inversement) et garde le choix
+function changerTheme() {
+  document.body.classList.toggle("sombre");
+  const estSombre = document.body.classList.contains("sombre");
+  boutonTheme.textContent = estSombre ? "Clair" : "Sombre";
+  localStorage.setItem("theme", estSombre ? "sombre" : "clair");
 }
 
-body.sombre {
-  --fond: #1a1814;
-  --fond-gris: #221f1a;
-  --carte: #2c2822;
-  --tag: #3d3426;
-  --bordure: #3a362f;
-  --texte: #f1ede4;
-  --texte-doux: #b8b2a5;
-  --accent: #d4a94a;
-}
-
-* {
-  box-sizing: border-box;
-}
-
-html {
-  scroll-behavior: smooth;
-  scroll-padding-top: 70px;
-}
-
-body {
-  margin: 0;
-  font-family: Arial, Helvetica, sans-serif;
-  background: var(--fond);
-  color: var(--texte);
-  line-height: 1.6;
-}
-
-a {
-  color: var(--accent);
-}
-
-.menu {
-  position: sticky;
-  top: 0;
-  z-index: 10;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  padding: 15px 30px;
-  background: var(--fond);
-  border-bottom: 1px solid var(--bordure);
-}
-
-.logo {
-  font-size: 1.4rem;
-  font-weight: bold;
-  text-decoration: none;
-  color: var(--texte);
-}
-
-.menu nav a {
-  margin-left: 20px;
-  text-decoration: none;
-  color: var(--texte-doux);
-  font-size: 0.9rem;
-}
-
-.menu nav a:hover,
-.menu nav a.actif {
-  color: var(--accent);
-}
-
-.bouton-petit {
-  padding: 6px 14px;
-  border: 1px solid var(--bordure);
-  border-radius: 20px;
-  background: var(--carte);
-  color: var(--texte);
-  cursor: pointer;
-  font-size: 0.8rem;
-}
-
-.bouton-petit:hover {
-  border-color: var(--accent);
-}
-
-section {
-  padding: 70px 30px;
-  max-width: 1000px;
-  margin: 0 auto;
-}
-
-.fond-gris {
-  max-width: none;
-  background: var(--fond-gris);
-}
-
-.fond-gris > * {
-  max-width: 940px;
-  margin-left: auto;
-  margin-right: auto;
-}
-
-h2 {
-  font-size: 2.2rem;
-  margin: 0 0 10px;
-}
-
-.sous-titre {
-  color: var(--texte-doux);
-  margin-bottom: 30px;
-}
-
-.accueil {
-  padding-top: 100px;
-}
-
-.petit-titre {
-  color: var(--accent);
-  font-weight: bold;
-}
-
-h1 {
-  font-size: 3.5rem;
-  line-height: 1.1;
-  margin: 10px 0 20px;
-}
-
-.intro {
-  max-width: 500px;
-  color: var(--texte-doux);
-}
-
-.badge {
-  display: inline-block;
-  padding: 8px 16px;
-  background: #e3ece6;
-  color: #2f6b4f;
-  border-radius: 30px;
-  font-size: 0.9rem;
-}
-
-.boutons {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 12px;
-  margin-top: 20px;
-}
-
-.bouton {
-  padding: 12px 24px;
-  border: 1px solid var(--bordure);
-  border-radius: 30px;
-  text-decoration: none;
-  color: var(--texte);
-  background: var(--carte);
-}
-
-.bouton-plein {
-  background: var(--accent);
-  border-color: var(--accent);
-  color: white;
-}
-
-.bouton:hover {
-  opacity: 0.8;
-}
-
-.carte {
-  background: var(--carte);
-  padding: 24px;
-  border-radius: 16px;
-}
-
-.carte h3 {
-  margin-top: 0;
-  color: var(--accent);
-}
-
-.grille {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-  gap: 20px;
-}
-
-.deux-colonnes {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-  gap: 30px;
-  margin-top: 20px;
-}
-
-.carte ul {
-  list-style: none;
-  padding: 0;
-  margin: 0;
-}
-
-.carte li {
-  padding: 10px 0;
-  border-bottom: 1px solid var(--bordure);
-}
-
-.carte li span {
-  color: var(--accent);
-  font-weight: bold;
-  margin-right: 10px;
-}
-
-.tag {
-  display: inline-block;
-  padding: 4px 12px;
-  margin: 4px 4px 0 0;
-  background: var(--tag);
-  border-radius: 20px;
-  font-size: 0.85rem;
-}
-
-.projet {
-  display: block;
-  text-decoration: none;
-  color: var(--texte);
-  border: 1px solid transparent;
-}
-
-.projet:hover {
-  border-color: var(--accent);
-}
-
-.techno {
-  margin: 0;
-  color: var(--accent);
-  font-size: 0.8rem;
-  font-weight: bold;
-}
-
-.projet h3 {
-  margin: 5px 0 10px;
-  color: var(--texte);
-}
-
-footer {
-  text-align: center;
-  padding: 30px;
-  color: var(--texte-doux);
-  font-size: 0.9rem;
-}
-
-#bouton-haut {
-  position: fixed;
-  right: 20px;
-  bottom: 20px;
-  width: 44px;
-  height: 44px;
-  border: none;
-  border-radius: 50%;
-  background: var(--accent);
-  color: white;
-  font-size: 1.3rem;
-  cursor: pointer;
-  opacity: 0;
-  pointer-events: none;
-  transition: opacity 0.3s;
-}
-
-#bouton-haut.visible {
-  opacity: 1;
-  pointer-events: auto;
-}
-
-@media (max-width: 700px) {
-  .menu {
-    flex-direction: column;
-    gap: 8px;
-  }
-  .menu nav a {
-    margin: 0 8px;
-  }
-  h1 {
-    font-size: 2.5rem;
+// Remet le thème choisi lors de la dernière visite
+function chargerTheme() {
+  if (localStorage.getItem("theme") === "sombre") {
+    document.body.classList.add("sombre");
+    boutonTheme.textContent = "Clair";
   }
 }
 
-.carte li span {
-  display: inline-block;
-  min-width: 95px;
+// Écrit l'année actuelle dans le pied de page
+function afficherAnnee() {
+  document.getElementById("annee").textContent = new Date().getFullYear();
 }
 
-.date {
-  margin: 0;
-  color: var(--accent);
-  font-size: 0.85rem;
-  font-weight: bold;
-}
-
-.projet {
-  padding: 0;
-  overflow: hidden;
-}
-
-.projet-texte {
-  padding: 24px;
-}
-
-.projet img {
-  display: block;
-  width: 100%;
-  height: 200px;
-  object-fit: cover;
-  object-position: top;
-  background: var(--tag);
-}
-
-.accroche {
-  font-size: 1.6rem;
-  min-height: 2.4em;
-  max-width: 600px;
-}
-
-.curseur {
-  color: var(--accent);
-  animation: clignote 1s infinite;
-}
-
-@keyframes clignote {
-  50% { opacity: 0; }
-}
-
-.apparait {
-  opacity: 0;
-  transform: translateY(30px);
-  transition: opacity 0.6s, transform 0.6s;
-}
-
-.apparait.visible {
-  opacity: 1;
-  transform: none;
-}
-
-.espace {
-  margin-top: 20px;
-}
-
-.onglets {
-  display: flex;
-  gap: 8px;
-  margin-bottom: 16px;
-}
-
-.onglet.actif {
-  background: var(--accent);
-  border-color: var(--accent);
-  color: white;
-}
-
-.lettre-texte[hidden] {
-  display: none;
-}
-
-.lettre-texte .bouton {
-  display: inline-block;
-  margin-top: 10px;
-}
-
-details.carte {
-  margin-bottom: 14px;
-}
-
-details summary {
-  cursor: pointer;
-  font-weight: bold;
-}
-
-details ol,
-.projet ol {
-  padding-left: 20px;
-}
-
-.note {
-  color: var(--texte-doux);
-  font-size: 0.9rem;
-  font-style: italic;
-}
-
-@media (max-width: 700px) {
-  .menu nav {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
+// Écrit puis efface les phrases de l'accueil lettre par lettre
+function effetMachine() {
+  const mot = mots[indexMot];
+  const zone = document.getElementById("machine");
+  if (enTrainDEffacer) {
+    indexLettre--;
+  } else {
+    indexLettre++;
   }
+  zone.textContent = mot.slice(0, indexLettre);
+
+  let delai = enTrainDEffacer ? 40 : 80;
+  if (!enTrainDEffacer && indexLettre === mot.length) {
+    enTrainDEffacer = true;
+    delai = 1800;
+  } else if (enTrainDEffacer && indexLettre === 0) {
+    enTrainDEffacer = false;
+    indexMot = (indexMot + 1) % mots.length;
+    delai = 400;
+  }
+  setTimeout(effetMachine, delai);
 }
+
+// Fait apparaître en douceur chaque bloc quand il entre dans l'écran
+function faireApparaitre(entrees) {
+  entrees.forEach(function (entree) {
+    if (entree.isIntersecting) {
+      entree.target.classList.add("visible");
+    }
+  });
+}
+
+// Affiche la lettre dans la langue choisie (français ou anglais)
+function changerLangue(evenement) {
+  const langue = evenement.target.dataset.langue;
+  document.querySelectorAll(".onglet").forEach(function (bouton) {
+    bouton.classList.toggle("actif", bouton === evenement.target);
+  });
+  document.getElementById("lettre-fr").hidden = langue !== "fr";
+  document.getElementById("lettre-en").hidden = langue !== "en";
+}
+
+// Colore dans le menu le lien de la section qu'on est en train de lire
+function surlignerMenu() {
+  let actuelle = "";
+  sections.forEach(function (section) {
+    if (window.scrollY >= section.offsetTop - 100) {
+      actuelle = section.id;
+    }
+  });
+  liensMenu.forEach(function (lien) {
+    lien.classList.toggle("actif", lien.getAttribute("href") === "#" + actuelle);
+  });
+}
+
+// Affiche le bouton "remonter" seulement quand on a descendu la page
+function gererBoutonHaut() {
+  boutonHaut.classList.toggle("visible", window.scrollY > 400);
+}
+
+// Remonte tout en haut de la page en douceur
+function remonter() {
+  window.scrollTo({ top: 0, behavior: "smooth" });
+}
+
+// Copie l'adresse e-mail dans le presse-papier
+function copierEmail() {
+  const email = document.getElementById("email").textContent;
+  navigator.clipboard.writeText(email);
+  boutonCopier.textContent = "Copié !";
+  setTimeout(function () {
+    boutonCopier.textContent = "Copier";
+  }, 2000);
+}
+
+// Lance les deux actions à chaque défilement de la page
+function auDefilement() {
+  surlignerMenu();
+  gererBoutonHaut();
+}
+
+const observateur = new IntersectionObserver(faireApparaitre, { threshold: 0.15 });
+document.querySelectorAll(".apparait").forEach(function (bloc) {
+  observateur.observe(bloc);
+});
+
+boutonTheme.addEventListener("click", changerTheme);
+boutonHaut.addEventListener("click", remonter);
+boutonCopier.addEventListener("click", copierEmail);
+document.querySelectorAll(".onglet").forEach(function (bouton) {
+  bouton.addEventListener("click", changerLangue);
+});
+window.addEventListener("scroll", auDefilement);
+
+chargerTheme();
+afficherAnnee();
+effetMachine();
+auDefilement();
