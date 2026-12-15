@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Inscription au Musée du CNAM</title>
+</head>
+<body>
+
+    <h1>Inscription à l'exposition du Musée du CNAM</h1>
+    
+    <p>
+        Participez à la conférence sur l'histoire des machines à calculer au Musée du CNAM. 
+        Découvrez l'exposition des flops.
+    </p>
+<form action="dkibidi" method="POST">
+
+
+
+
+    <fieldset>
+        <label for="jeux" >jeux:</label>
+        <input type="text" id="jeux" name="jeux">
+    </fieldset>
+</form>
+    <form method="POST" action="inscription.php">
+
+        <fieldset>
+            <legend>Informations personnelles</legend>
+            
+            <label for="nom">Nom :</label>
+            <input type="text" id="nom" name="nom" required><br>
+
+            <label for="prenom">Prénom :</label>
+            <input type="text" id="prenom" name="prenom" required><br>
+
+            <label for="email">Email :</label>
+            <input type="email" id="email" name="email" placeholder="exemple@mail.com" required><br>
+
+            <label for="tel">Téléphone :</label>
+            <input type="text" id="tel" name="telephone" placeholder="06 12 34 56 78"><br>
+
+            <label for="date_naissance">Date de naissance :</label>
+            <input type="date" id="date_naissance" name="date_naissance">
+        </fieldset>
+
+        <fieldset>
+            <legend>Détails de participation</legend>
+
+            <label for="participants">Nombre de participants :</label>
+            <input type="number" id="participants" name="nb_participants" min="1" max="10" required><br>
+
+            <label for="billet">Type de billet :</label>
+            <select id="billet" name="type_billet" required>
+                <option value="">-- Choisissez un type de billet --</option>
+                <option value="gratuit">Gratuit</option>
+                <option value="etudiant">Étudiant - 10€</option>
+                <option value="plein">Plein tarif - 25€</option>
+            </select><br>
+
+            <label for="regime">Régime alimentaire :</label>
+            <select id="regime" name="regime_alimentaire">
+                <option value="aucune">Aucune restriction</option>
+                <option value="vegetarien">Végétarien</option>
+                <option value="vegetalien">Végétalien</option>
+                <option value="sans_gluten">Sans gluten</option>
+            </select>
+        </fieldset>
+
+        <fieldset>
+            <legend>Commentaires</legend>
+            <label for="message">Message / Commentaires :</label><br>
+            <textarea id="message" name="commentaires" rows="5" cols="50" placeholder="Questions, besoins spécifiques..."></textarea>
+        </fieldset>
+
+        <br>
+        <label for="cgv">J'accepte les conditions générales de participation</label>
+         <input type="checkbox" id="cgv" name="accept_conditions" required>
+        <br><br>
+
+        <button type="submit">Confirmer mon inscription</button>
+
+    </form>
+
+</body>
+</html>
